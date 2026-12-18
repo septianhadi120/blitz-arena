@@ -1,0 +1,8 @@
+node_modules/
+.next/
+target/
+.pow-target/
+*.keypair.json
+*-keypair.json
+.env*
+.vercel/
